@@ -8,7 +8,7 @@ At present the user interface accepts user card indices and calculate request in
     * select a unit testing framework (Jasmine, probably, but consider Mocha one more time),
     * select a unit tests task runner (Gulp more likely than not, but maybe good old Grunt - evaluate some more), and
     * create test/calcSpec.js unit tests source file,
-    * remaining sub-tasks to complete parent task,
+    * remaining sub-tasks to complete parent task, including documenting the installer and developer workflows in README.md,
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
 * place calculation results somewhere in the UI - <textarea> probably OK for an initial draft, then
 * find a web home for that page - probably [GitHub Pages](https://pages.github.com/) - and manually publish the site.
