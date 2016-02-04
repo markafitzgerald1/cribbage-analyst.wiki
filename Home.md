@@ -4,11 +4,9 @@ The short-term goal of this project is to create an in-browser, backend-free sin
 
 At present the user interface accepts user card indices and calculate request input, but does nothing with either.  Next tasks to get basic end-to-end project workflow established are:
 * have the user interface do something with its input on 'Calculate' click:
-    * create some calc.js source file,
-    * select a unit testing framework (Jasmine, probably, but consider Mocha one more time),
-    * select a unit tests task runner (Gulp more likely than not, but maybe good old Grunt - evaluate some more), and
-    * create test/calcSpec.js unit tests source file,
-    * remaining sub-tasks to complete parent task, including documenting the installer and developer workflows in README.md,
+    * automate source and Jasmine specs linting via Gulp & document for developers,
+    * TDD implement card index list string parsing,
+    * call the parser from the UI and provide to the user parse pass/fail output,
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
 * place calculation results somewhere in the UI - <textarea> probably OK for an initial draft, then
 * find a web home for that page - probably [GitHub Pages](https://pages.github.com/) - and manually publish the site.
