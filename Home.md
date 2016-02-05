@@ -4,7 +4,6 @@ The short-term goal of this project is to create an in-browser, backend-free sin
 
 At present the user interface accepts user card indices and calculate request input, but does nothing with either.  Next tasks to get basic end-to-end project workflow established are:
 * have the user interface do something with its input on 'Calculate' click:
-    * automate source and Jasmine specs linting via Gulp & document for developers - [Issue #4](../issues/4),
     * TDD implement card index list string parsing - [Issue #5](../issues/5),
     * call the parser from the UI and provide to the user parse pass/fail output,
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
