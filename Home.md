@@ -1,17 +1,17 @@
 Welcome to the cribbage-analyst wiki!
 
-The short-term goal of this project is to create an in-browser, backend-free single page application via which a cribbage player can analyze basic discard and possible play situations in two-player cribbage.
+The short-term goal of this project is to create a [single page application (SPA)](https://en.wikipedia.org/wiki/Single-page_application) via which a two-player [cribbage](https://en.wikipedia.org/wiki/Cribbage) game participant can analyze basic discard and possible play situations.  This would functionally resemble [my similar 2004 SPA](http://www.oocities.org/mark_gamez/cribCalc.html), but would have a more up to date [user interface (UI)](https://en.wikipedia.org/wiki/User_interface), more modern JavaScript code, and a modern automated code quality and test suite.
 
 At present the user interface accepts user card indices and calculate request input, but does nothing with either.  Next tasks to get basic end-to-end project workflow established are:
 * have the user interface do something with its input on 'Calculate' click:
-    * TDD implement card index list string parsing - [Issue #5](../issues/5),
+    * [TDD](https://en.wikipedia.org/wiki/Test-driven_development) implement card index list string parsing - [Issue #5](../issues/5),
     * call the parser from the UI and provide to the user parse pass/fail output,
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
 * place calculation results somewhere in the UI - <textarea> probably OK for an initial draft, then
 * find a web home for that page - probably [GitHub Pages](https://pages.github.com/) - and manually publish the site.
 
 Once this workflow has been established we can work on:
-* better hand input UX with e2e test coverage,
-* deeper calculations with full unit test coverage,
+* better hand input [UX](https://en.wikipedia.org/wiki/User_experience) with [e2e test](https://www.techopedia.com/definition/7035/end-to-end-test) coverage,
+* deeper calculations with full [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage,
 * better calculation result presentation and UX (sortable table?) with e2e test coverage, and
 * full test suite gated site publication automation ([grunt-deploy-site](https://www.npmjs.com/package/grunt-deploy-site)).
