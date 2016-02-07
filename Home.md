@@ -3,7 +3,7 @@ Welcome to the cribbage-analyst wiki!
 The short-term goal of this project is to create a [single page application (SPA)](https://en.wikipedia.org/wiki/Single-page_application) via which a two-player [cribbage](https://en.wikipedia.org/wiki/Cribbage) game participant can analyze basic discard and possible play situations.  This would functionally resemble [my similar 2004 SPA](http://www.oocities.org/mark_gamez/cribCalc.html), but would have a more up to date [user interface (UI)](https://en.wikipedia.org/wiki/User_interface), more modern JavaScript code, and a modern automated code quality and test suite.
 
 At present the user interface accepts user card indices and calculate request input, but does nothing with either.  Next tasks to get basic end-to-end project workflow established are:
-* have the user interface do something with its input on 'Calculate' click (issue #3):
+* have the user interface do something with its input on 'Calculate' click ([issue #3](../issues/3)):
     * call the card indices parser from the UI and provide to the user some sort of parse output to indicate that the page is 'alive' :),
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
 * place calculation results somewhere in the UI - <textarea> probably OK for an initial draft, then
