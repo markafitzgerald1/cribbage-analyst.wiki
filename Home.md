@@ -4,8 +4,7 @@ The short-term goal of this project is to create a [single page application (SPA
 
 At present the user interface accepts user card indices and calculate request input, but does nothing with either.  Next tasks to get basic end-to-end project workflow established are:
 * have the user interface do something with its input on 'Calculate' click:
-    * [TDD](https://en.wikipedia.org/wiki/Test-driven_development) implement card index list string parsing - [Issue #5](../issues/5),
-    * call the parser from the UI and provide to the user parse pass/fail output,
+    * call the card indices parser from the UI and provide to the user some sort of parse output to indicate that the page is 'alive' :),
 * have the user interface calculate meaningful in a cribbage sense with its input on 'Calculate' click,
 * place calculation results somewhere in the UI - <textarea> probably OK for an initial draft, then
 * find a web home for that page - probably [GitHub Pages](https://pages.github.com/) - and manually publish the site.
