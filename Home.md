@@ -14,4 +14,4 @@ Once this workflow has been established we can work on:
 * better hand input [UX](https://en.wikipedia.org/wiki/User_experience) with [e2e test](https://www.techopedia.com/definition/7035/end-to-end-test) coverage,
 * deeper calculations with full [unit test](https://en.wikipedia.org/wiki/Unit_testing) coverage,
 * better calculation result presentation and UX (sortable table?) with e2e test coverage, and
-* full test suite gated site publication automation ([grunt-deploy-site](https://www.npmjs.com/package/grunt-deploy-site)).
+* full test suite gated site publication automation (e.g. publish to [GitHub Pages](https://pages.github.com/) via [gulp-gh-pages](https://github.com/shinnn/gulp-gh-pages)).
